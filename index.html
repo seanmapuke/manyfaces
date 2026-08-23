@@ -14,7 +14,6 @@
     :root {
       --bg: #0a0a0a;
       --fg: #e8e4dc;
-      --line: rgba(232,228,220,0.12);
     }
 
     html, body {
@@ -29,18 +28,7 @@
       align-items: center;
       justify-content: center;
       padding: 40px 24px;
-      position: relative;
     }
-
-    body::before, body::after {
-      content: '';
-      position: fixed;
-      left: 40px; right: 40px;
-      height: 1px;
-      background: var(--line);
-    }
-    body::before { top: 40px; }
-    body::after  { bottom: 40px; }
 
     .logo-wrap {
       width: 420px;
